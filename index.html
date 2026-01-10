@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio — Dzaka Muzhaffar Ihsan</title>
+  <link href="fonts.googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #3b82f6;
+      --bg-dark: #0f172a;
+      --card-bg: rgba(30, 41, 59, 0.5);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * { box-sizing: border-box; transition: all 0.3s ease; }
+    
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(59, 130, 246, 0.05) 0%, transparent 40%);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .container { max-width: 1000px; margin: 40px auto; padding: 20px; }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin-bottom: 40px;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .muka-frame {
+      flex: 0 0 160px;
+      height: 160px;
+    }
+
+    .muka-frame img {
+      width: 100%; height: 100%; object-fit: cover;
+      border-radius: 20px; border: 2px solid var(--border);
+    }
+
+    h1 { font-size: 32px; margin: 0; background: linear-gradient(to right, #fff, #74a9ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .status-tag { display: inline-block; padding: 4px 12px; background: rgba(59, 130, 246, 0.1); color: var(--primary); border-radius: 20px; font-size: 13px; font-weight: 600; margin-top: 8px; }
+
+    .grid-layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 25px; }
+
+    .card { background: var(--card-bg); backdrop-filter: blur(10px); border: 1px solid var(--border); border-radius: 18px; padding: 25px; margin-bottom: 20px; }
+    h2 { font-size: 18px; margin-top: 0; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 15px; }
+    
+    .bio-text {  font-size: 15px; text-align: justify; }
+
+    /* Timeline Pendidikan */
+    .edu-list { border-left: 2px solid var(--border); padding-left: 20px; list-style: none; margin: 0; }
+    .edu-item { position: relative; margin-bottom: 15px; font-size: 14px; }
+    .edu-item::before { content: ''; position: absolute; left: -27px; top: 6px; width: 12px; height: 12px; background: var(--primary); border-radius: 50%; }
+    .edu-year { font-weight: 700; color: var(--text-main); }
+
+    /* Pencapaian & Skill */
+    .achievement-item { display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.03); padding: 12px; border-radius: 10px; margin-top: 10px; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .tag { padding: 5px 12px; background: rgba(255,255,255,0.05); border-radius: 8px; font-size: 13px; border: 1px solid var(--border); }
+
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    td { padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .label { color: var(--text-muted); }
+    .val { text-align: right; font-weight: 600; }
+
+    .links { display: flex; gap: 10px; margin-top: 15px; }
+    .btn { flex: 1; padding: 10px; text-align: center; text-decoration: none; border-radius: 10px; font-size: 14px; font-weight: 600; border: 1px solid var(--primary); color: var(--primary); }
+    .btn:hover { background: var(--primary); color: white; }
+
+    footer { text-align: center; margin-top: 40px; color: var(--text-muted); font-size: 13px; }
+
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    @media (max-width: 768px) { .grid-layout { grid-template-columns: 1fr; } header { flex-direction: column; text-align: center; } }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="muka-frame">
+      <img src="jkjk.jpeg" alt="Dzaka Muzhaffar Ihsan">
+    </div>
+    <div>
+      <h1>Dzaka Muzhaffar Ihsan</h1>
+      <div class="status-tag">Pelajar Kelas 12 SMA Gunung Madu</div>
+    </div>
+  </header>
+
+  <div class="grid-layout">
+    <div class="left-col">
+      <div class="card">
+        <h2>Tentang Saya</h2>
+        <p class="bio-text">
+          <strong>Dzaka Muzhaffar Ihsan</strong>, atau akrab disapa <strong>Dzaka</strong>, adalah seorang pelajar kelas 12 di <strong>SMA Gunung Madu</strong>. Lahir di Lampung Tengah pada 13 Juni 2008, Dzaka memiliki fokus akademik yang kuat pada mata pelajaran <strong>Biologi dan Fisika</strong>. Selain prestasi akademik, ia memiliki keahlian di dunia kreatif dan menguasai berbagai keahlian desain seperti editing gambar dan vidio.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Pencapaian</h2>
+        <div class="achievement-item">
+          <span>⭐</span>
+          <div>
+            <strong>Tahfidz Al-Qur'an Juz 30</strong>
+          </div>
+        </div>
+         <div class="achievement-item">
+          <span>⭐</span>
+          <div>
+            <strong>Peringkat 3 besar SMA Gunung Madu</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Riwayat Pendidikan</h2>
+        <ul class="edu-list">
+          <li class="edu-item"><span class="edu-year">2023 - Sekarang:</span> SMA Gunung Madu (Kelas 12)</li>
+          <li class="edu-item"><span class="edu-year">2020 - 2023:</span> SMP Satya Dharma Sudjana</li>
+          <li class="edu-item"><span class="edu-year">2014 - 2020:</span> SDN 1 Gunung Madu</li>
+          <li class="edu-item"><span class="edu-year">2012 - 2014:</span> TK Satya Dharma Sudjana</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="right-col">
+      <div class="card">
+        <h2>Data Singkat</h2>
+        <table>
+          <tr><td class="label">Nama Lengkap</td><td class="val">Dzaka Muzhaffar Ihsan</td></tr>
+          <tr><td class="label">Panggilan</td><td class="val">Dzaka</td></tr>
+          <tr><td class="label">Tanggal Lahir</td><td class="val">13 Juni 2008</td></tr>
+          <tr><td class="label">Usia</td><td class="val">17 Tahun</td></tr>
+          <tr><td class="label">Tempat Tinggal</td><td class="val">Lampung Tengah, Indonesia</td></tr>
+          <tr><td class="label">Agama</td><td class="val">Islam</td></tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Softskills</h2>
+        <div class="skill-tags">
+          <span class="tag">Editing Video</span>
+          <span class="tag">Editing Foto</span>
+          <span class="tag">Menggambar</span>
+          <span class="tag">Desain Visual</span>
+           <span class="tag">Basic English</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Tautan</h2>
+        <div class="links">
+          <a href="https://www.instagram.com/dzzka._?igsh=eGlsd3J4aXd0ZGZy" target="_blank" class="btn">Instagram</a>
+          <a href="https://wa.me/6285366253636" target="_blank" class="btn">Whatsapp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Dzaka Muzhaffar Ihsan.
+  </footer>
+</div>
+
+</body>
+</html>
